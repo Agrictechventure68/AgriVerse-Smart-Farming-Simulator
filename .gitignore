@@ -3,18 +3,31 @@ _pycache_/
 *.pyc
 *.pyo
 *.pyd
+*.log
 
 # Virtual environment
 venv/
+.env/
 
-# VSCode or PyCharm
+# IDE and OS files
 .vscode/
 .idea/
-
-# System files
 .DS_Store
 Thumbs.db
 
-# Build
+# Cache and temporary files
+*.sqlite3
+*.bak
+*.tmp
+
+# Build artifacts
 build/
 dist/
+*.egg-info
+
+# Node or frontend files
+node_modules/
+
+# Other
+.env.local
+*.zip
