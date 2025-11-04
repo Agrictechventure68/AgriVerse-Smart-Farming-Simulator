@@ -1,0 +1,27 @@
+{
+  "crop": [
+    "Plant maize in well-drained soil during early rains.",
+    "Tomatoes grow best with consistent sunlight and moderate watering.",
+    "Rotate crops yearly to maintain soil fertility."
+  ],
+  "soil": [
+    "Test your soil pH before planting to choose the right crops.",
+    "Add organic manure to improve soil structure.",
+    "Avoid overwatering to prevent soil compaction and erosion."
+  ],
+  "weather": [
+    "Prepare irrigation systems ahead of dry seasons.",
+    "Harvest early when heavy rains are predicted.",
+    "Use mulch to retain moisture during hot weather."
+  ],
+  "livestock": [
+    "Ensure regular veterinary checks for your animals.",
+    "Provide clean water and balanced feed daily.",
+    "Maintain dry bedding areas to prevent infections."
+  ],
+  "general": [
+    "Farming thrives on consistency — monitor your crops and livestock daily.",
+    "Keep records of planting dates, fertilizer use, and yield.",
+    "Stay informed about market prices and weather trends."
+  ]
+}

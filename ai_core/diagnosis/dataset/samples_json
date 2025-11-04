@@ -1,0 +1,17 @@
+{
+  "Leaf Spot": {
+    "keywords": ["brown spots", "leaf discoloration", "fungal"],
+    "cause": "Fungal infection due to moisture",
+    "solution": "Apply copper-based fungicide and ensure proper spacing."
+  },
+  "Root Rot": {
+    "keywords": ["wilting", "root decay", "soggy soil"],
+    "cause": "Overwatering or poor drainage",
+    "solution": "Improve soil drainage and reduce watering frequency."
+  },
+  "Aphid Infestation": {
+    "keywords": ["tiny insects", "sticky leaves", "curled leaves"],
+    "cause": "Aphids feeding on plant sap",
+    "solution": "Spray neem oil or introduce natural predators like ladybugs."
+  }
+}

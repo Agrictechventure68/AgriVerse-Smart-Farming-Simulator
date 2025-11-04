@@ -1,0 +1,6 @@
+[
+  {"crop": "Ugu", "disease": "Leaf Spot", "symptom": "Brown patches on leaves"},
+  {"crop": "Maize", "disease": "Stem Borer", "symptom": "Boreholes on stems"},
+  {"crop": "Rice", "disease": "Blast", "symptom": "Spots on leaves and neck"},
+  {"crop": "Tomato", "disease": "Early Blight", "symptom": "Dark concentric rings"}
+]

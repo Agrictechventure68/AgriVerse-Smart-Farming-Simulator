@@ -1,0 +1,5 @@
+crop_name,growth_time_days,yield_kg_per_acre,water_needs_liters_per_day
+Maize,90,3000,250
+Rice,120,3500,400
+Ugu,60,1800,200
+Tomato,80,2500,220

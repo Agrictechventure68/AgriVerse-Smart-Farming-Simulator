@@ -1,0 +1,4 @@
+season,avg_temp,humidity,rainfall_mm
+Dry,32,40,50
+Rainy,26,80,250
+Harmattan,22,50,10

@@ -1,0 +1,4 @@
+soil_type,ph,min_temp,max_temp,nutrient_level
+Loamy,6.5,18,35,High
+Clay,5.8,15,32,Medium
+Sandy,7.0,20,40,Low

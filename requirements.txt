@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pydantic
+
+(Simple and lightweight — compatible with Render or Replit)
